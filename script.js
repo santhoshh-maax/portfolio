@@ -449,9 +449,10 @@
       answer: "⭐ Santhosh received the <strong>SAF Medical Contingent Star Award twice (2022, 2023)</strong> for excellence during his National Service."
     },
     {
-      patterns: [/aws/i, /amazon web services/i, /data engineer/i, /ai practitioner/i, /aif(-c01)?/i, /credly/i, /aws cert/i, /cloud cert/i],
+      patterns: [/aws/i, /amazon web services/i, /data engineer/i, /ai practitioner/i, /aif(-c01)?/i, /credly/i, /skillsprofile|skill\s*builder/i, /aws cert/i, /cloud cert/i],
       answer: "🏅 Santhosh holds two official AWS certifications:<br>• <strong>AWS Certified Data Engineer – Associate</strong><br>• <strong>AWS Certified AI Practitioner</strong> (Foundational Level)<br><br>Along with 20+ specialized AWS course certificates spanning Agentic AI, Bedrock, S3 Vectors, Prompt Engineering, and Modern Data Architecture!",
       actions: [
+        { text: '☁️ AWS Skills Profile', type: 'link', url: 'https://skillsprofile.skillbuilder.aws/user/santhosh-panneer-selvam/certification-badges' },
         { text: '🏅 Verify Data Engineer Badge', type: 'link', url: 'https://www.credly.com/badges/d4df2afa-c578-4e9c-97f8-857c2f0f5f37/public_url' },
         { text: '🤖 Verify AI Practitioner Badge', type: 'link', url: 'https://www.credly.com/badges/1d690d53-7396-47c7-90c7-fb2fe14cd98c/public_url' },
         { text: '🏆 Scroll to Academics & Certs', type: 'scroll', target: '#academics' }
